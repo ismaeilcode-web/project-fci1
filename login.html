@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title> AIS_ac.eg</title>
+
+<style>
+body{
+background: #520707;
+background: radial-gradient(circle, rgba(82, 7, 7, 1) 0%, rgba(7, 7, 66, 1) 100%, rgba(77, 11, 47, 1) 35%, rgba(14, 14, 74, 1) 61%);
+}
+.main-title {
+    position: absolute;
+    top: -20px; /* زيادة الهامش العلوي */
+    left: 50%;
+    transform: translateX(-50%);
+    color: #1a0101; /* لون أحمر درامي واضح */
+    font-size: 3em;
+    font-weight: bold;
+    text-shadow: 0 0 15px rgba(241, 17, 17, 0.9); /* توهج قوي */
+    white-space: nowrap; 
+    padding: 10px 20px;
+    background-color: rgba(63, 1, 1, 0.925); /* خلفية خفيفة للعنوان */
+    border-radius: 5px;
+    letter-spacing: 2px;
+}
+.headings{
+        position: absolute;
+    top: 90px; /* زيادة المسافة من الأعلى لعدم التداخل مع العنوان */
+    left: 50%;
+    transform: translateX(-50%);
+    width: 90%; /* زيادة عرض الحاوية */
+    display:flex;
+    justify-content: space-around; 
+    background-color: rgba(20, 20, 20, 0.7); /* خلفية شريط التنقل */
+    padding: 10px 10px;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
+}
+.headings a {
+    color: #ccc;
+    text-decoration: none;
+    font-size: 1.2em;
+    padding: 5px 12px;
+    transition: color 0.3s, text-shadow 0.3s, transform 0.3s;
+    position: relative;
+}
+.headings a:hover {
+    color: #ca0404; /* لون بنفسجي متوهج عند التحويم */
+    text-shadow: 5 5 8px #50030398;
+    transform: scale(1.05); /* تكبير خفيف */
+}
+.footer-links {
+    position: absolute;
+    height: 95px;
+    margin-block-start: 5px;
+    bottom: 0px;
+    left: 50%;
+    transform: translateX(-50%);
+    text-align: center;
+    background-color: #020014b3;
+    padding: 4px 5px;
+    border-radius: 20px;
+    color: #ccc;
+}
+.footer-links h3 {
+    margin-bottom: 10px;
+    color: #b80e176b; /* لون ذهبي باهت للعنوان */
+}
+
+.social-icons a img {
+    width: 40px; 
+    height: 40px;
+    margin: 0 10px;
+    transition: transform 0.3s, filter 0.3s;
+    filter: brightness(0.8) grayscale(0.2); /* تأثير خافت قليلاً */
+}
+
+.social-icons a img:hover {
+    transform: scale(1.2);
+    filter: brightness(1) grayscale(0); /* الصورة تصبح واضحة ومكبرة عند التحويم */
+}
+      /* [COLOR-CODE-START] انسخ كامل محتوى وسم <style> من ملف index.html هنا [COLOR-CODE-END] */
+
+        /* إضافة تنسيقات النماذج (نفس التنسيقات من register.html) */
+        .auth-container {
+            position: relative;
+            bottom: -15px;
+            max-width: 400px;
+            margin: 150px auto;
+            padding: 40px;
+            background-color: #1f0202;
+            border-radius: 20px;
+            box-shadow: 0 0 25px rgba(140, 122, 230, 0.2);
+            backdrop-filter: blur(5px);
+            text-align: center;
+        }
+
+        .auth-container h2 {
+            color: #e08b1a;
+            margin-bottom: 30px;
+            text-shadow: 0 0 10px rgba(255, 107, 107, 0.5);
+        }
+
+        .auth-form input[type="email"],
+        .auth-form input[type="password"] {
+            width: 90%;
+            padding: 12px;
+            margin-bottom: 20px;
+            border: 1px solid #555;
+            border-radius: 5px;
+            background-color: #1a1a1a;
+            color: #ccc;
+            font-size: 1em;
+            transition: border-color 0.3s ease;
+        }
+
+        .auth-form input:focus {
+            outline: none;
+            border-color: #290112;
+        }
+        
+        .auth-form button {
+            width: 50%;
+            border: none;
+            cursor: pointer;
+            padding: 15px;
+            border-radius: 5px;
+            background-image: linear-gradient(45deg, #36041c, #4b1905);
+            color: #fff;
+            font-weight: bold;
+            font-size: 1.1em;
+            transition: opacity 0.3s, transform 0.3s;
+        }
+
+        .auth-form button:hover {
+            opacity: 0.9;
+            transform: translateY(-2px);
+        }
+
+        .auth-form p {
+            margin-top: 15px;
+            font-size: 0.9em;
+            color: #aaa;
+        }
+
+</style>
+
+
+</head>
+<body style="color: white;">
+<h1 class="main-title"><u><I>MYSTERIOUS CASES</I></u></h1>
+    <div class="headings">     
+
+<a href="home.html" >HOME</a></HOME>
+<a href="about.html" >ABOUT</a>
+<a href="login.html" >LOGIN</a>
+<a href="register.html" >REGISTER</a>
+<a href="Most famous resershers.html" >FAMOUS RESERCHERS</a>  
+<a href="contuct us.html">CONTACT US</a>
+</div>
+
+
+    <div class="footer-links">
+        <h3><span>My Links:</span></h3>
+        <div class="social-icons">
+            <a target="_blank" href="http://www.facebook.com/ahmd.asma.yl.586065"> 
+                <img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys/RD84QzQ5OjcBCgoKDQwNGg8PGjclHyU3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3N//AABEIAJQAzgMBEQACEQEDEQH/xAAbAAEAAQUBAAAAAAAAAAAAAAAAAgEDBAYHBf/EADwQAAICAQIEAwMJBQkBAAAAAAABAgMEBREGITFBElFhB3GhExQiQoGRscHRFSMkY6IyNENSU2KC0vAW/8QAGgEBAAIDAQAAAAAAAAAAAAAAAAEFAgMGBP/EADARAQACAQIEBAMIAwEAAAAAAAABAgMEEQUSITETQVFhFDKhFSJxgZGx0fAjQvFD/9oADAMBAAIRAxEAPwDAO9cWAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAput9t+fkDdm0aXqOS/4fAybPdW0aL6nDT5rx+rdTT5b/LWXpY/Buv3rdYTrX82xR+B57cT0tf8Abf8AJvrw/U2/12/GXp0+zrVJre7Lw635R8UvyR5bcZw+VZn9G+vCcvnaPqxc/gPW8WLnUqMqK/0ZPxfc0vxNuLi2nvO07x+Pb6NeThmekbxtP992tW1zpslVdCULIvaUZLZpllW0Wjes9HgtWaztPdEyQAAAAAAAAAAAAAAAAAAAAA3ngzhXEy6o5WpQVvi5wq5pJevmc5reKXm00wztHqvtJw6nLFsvWZ8m+4+nYeLHw4uLRSv5daj+BUXy5L/NMys646V+WNk776samVt8411wW7k+SRjWtrTy1jeU2tFY3s1XN9oelUTcKKr79vrJJL4lrj4PntG8zEPBfiWKvSOqGN7RdKsko30ZFW/fZSJvwbPHyzEorxPFPeJhs2navgalBSwsmFvonzX2dSuy6fLina9dntx5qZI+5O7z+JuG8XXMaTcY15kY/u70tn7n5o3aPW301vWvnDRqtJTPX0t6uR5eLfg5VuLlV/J3VS2lF/j7jrseSuSsXp2lzOSlsduW3eFkzYgAAAAAAAAAAAAAAAAAApJ7Lc8mtzeDgtfzenR4fGz1r5fw6lwbnwsw6knu0tmcbs6vu25PdcgOZe1HU7XqVGmQm4010q6aT/tSk2kn7lH4nQ8Fw15bZJ777KXimS3NFI7NGL1Ut84Q4JxNT0qrUNQutau3cKqpeFKKe3N+ZR6/imTFlnHjjt6rbSaCmTHF7+bzOLdFfDWp13aXkyjRPbwpWfTqkuz77Ps/sPRoNV8XjmuWOse3SWjV6f4a8Tj7T7vc4X46+VlDE1l7Slyjkf8Ab9Txa3hPLE3w/o9Wl4hzfcyPZ4x4bhreIsnEUfntUfoNclbHr4W/wPFoNbOmty2+Wfp7t+t0kZ681fmj6+zlU4SrnKucZRnF7SjJbNM6ytotG8ObmJidpRJAAAAAAAAAAAAAAAAAAt29YFHxu0xWkR26rjhFY5rz+D2+G9UlgZShJ/u5P7jn146zpeXG+lfS3IHPParhyq1vEztn8nfj/I79lKEm/ip/0nQcEyxtbH+am4rSd63aYXyob97NuIY0r9jZVnhUpOWNJ+b5uP37tfaUPGNHNv8APT8/5W/DdTEf4rfkscb8KZ09ZebptFmTDLe8ox5uue3f0Zlw3iGKMPJlnblY67R3nLz0jfdqepabmaVkrGz6HTc4qai2pbp991yLbDnx6ivNjneFdlxXxW5b9Jbt7POJZSnHSM6xtv8Au85P+n9Cl4tof/bHH4/ytOH6vefCv+TL484Y+dRnqmn175EVvfXH/ES+svVfE1cL1/JPhZO09vZPENFzx4mPv5+7nJ0iiAAAAAAAAAAAAAAAAACNkfFHl1R4eIaadRhmI7x1h7NDqPAyxM9p6ShCbW232HIuob9wdrTklTZP6UQNq4j0qviLQ7cWMlG5Lx0zfSM1039Oz95u02e2DJF4ac2KMtJpLjF1VuPdZj5FTqvql4LK5dYy/wDd+52mHLXNSL17OYyY7Y7zW3ds3AORpUNTWPqmLTK2ySePfYt/BNdI+S6cn5ldxXHnnFz47TtHeI8/76Pbw+2KL7XiN/KXVKM7Duunj05VNl1a3lXGacorzaOYtivWsWmOi+jJWZ2iern3tOzFLIow7cCUbIfTpyvFylF9Ul7y94LinackX6eio4nfeYpNevq0am2dFsLqZONlclKEl2a5ovLVraJrbtKqraazzR5O8aVlx1DTcbMh/ZvqjP70cNkx+HeaekurpbnpFvVz7j3htYNr1TChtjWS/fQX+HJ9/czoOF63njwb947e/wDxScR0nJPi07ef992mF0qQAAAAAAAAAAAAAAAAAtWLwy3XRnMcV0vg5PEr2n93Q8N1PiU5Ld4/ZkYGTPEyIWQfR8/Uqlm6tw5qscqiDT33XMCzxjwjTr1ay8Vxp1GEdozfKNqX1Z/k+x7NFrr6a3rV5NVpKZ6+7leXjZOBkzxs6izHyI83XZ196fdeqOrwajHmrzUlQZcN8VtrQu6Xn5GlZ9OZiS8Nlb327SXdP0YzYaZ8c479p+jHFktivF69/wB3VMmnA424dU6ZKM3u65fWpsXZ/n5o5atsvD9TtP8A2F/aMetw/wB6S5Nn4t+n5F2Pl1uFtL2lH9PP8zq6ZaXx+JWejn747VvyT3dr4UxbcLhvTca9bW148FJeT2OL1F4vmtaPOZdThry461n0ZWqYledp+Ti3x8VdtcotfYY4clseSt694ky0i9JrPaXC9muT6rqdz3ceAAAAAAAAAAAAAAAAAFJLeLXc1Z8Nc2OaW82zFltivF694Wly95xmXFbFeaW7w6zHkrkpF69pe/wvqzwshVzntXJ8jW2Or6ZlwyKltLcgV1XRtP1jH+R1LGhfDtvunH1UlzT9UbMeW+K3NSdpYXx1vG1oaRqPs02lJ6XqLUe1eTDxbf8AJfmi2w8ayV6ZI3V2ThdJ60nZd4V4e4m0DUJS/gbcS1bWwV8lv5NLw9THXa7T6rH8sxaPNlpdLlwW79GxZHDeLqeq4+p6pXXO7HX0K4b+F7Pk5f5tuq9SupqctMU4qz0l7Zw0teLzHWHvdDQ2te4p4kxdKwLVXZGzLnFxqri9+fm/cezQ6S2pyR6R3l5NZqa4Mc+s9nIEtkl5HYuWVAAAAAAAAAAAAAAAAABAt2R+su3Up+LaXxKeLXvHf8FrwzU8lvCt2lBT2e66nOL9s/DvFcsGUasmX0d+UhI6VpWtYubUnC2L36bMgepyl0As5GVj4sPFk2wrX+57AeFncV49SaxK3ZLtKfJfqRuNZ1fibJsi/l72o9qq+W/oenTaTJqLxFY6ec+TzajU0wVmZnr6NPysizKudtr5vouyXkdfgwUwUilYczmzWzXm1lo3NQAAAAAAAAAPoRIsW3+A12vs2VpuxZ56i9nsaZ1GzbGHdblqkV3+Jr+KiGfw6H7XRj8XCfhpU/bHo/uHxifhUlrC7oRrYPhJTjq9b67GUa2vmidLK7HVKJddvvMvi6T3YfDXjsj85qcmoT5PpzOd1eljFffH8v7L7S6icldr/NH1QnZseJ7E8TUMvGs/hr51vyTIQ3bSNe1f5v4r86zw+SSRCVjM1mLsbstldPz33+J7tPw3UZuu20e7xZtfhxee8+zzbtQusb8LUI+nUusHCsGPrf70/T9FTn4nmv0r92Pr+rFbcnvJtvzZaViKxtEbK+bWtO8qEsQkUCQAAAAAAACM+hjKYYGTXJ9Gzy5KzL0Uts8y7Gm33PFfHZ665IY08axeZpmlm6L1W3XZHsa5i0MomsrblKPVGM2mGcViUHft2MJyMuRH5xsY+IyjGqshEeKnw1Y5C8xzo5GRDNsS28W/vRqtipZtrkvWOrKxsuyMvFCpSfruK6SJLamYehHN1G/bxTfhXSKWyLDTYPC60jr9Xh1GXxOlp6M6h3NfvEWtLX81detI7MhJm6JaZhJInc2V2J3RspsSxRZkAAAAAAAAB8yJFtw9DCY3ZxKDqXkY8jLnlB48X1Rj4UJ8SUXiQf1TGcMM4yys2adXL6vwNU6ass66iYY9mjQn2NNtFEt1dZMLL4fT6SNU8P3ZxrtlP/nf5hH2bKftCPROPD0F1s3RlHDY9WP2hPoyqtFx4bbts3V0FIaray8s2vDor6QPRXBSrROa0siMIpckkbeWGE2mUtkSxV5EivICgBmSFt9TJiAAAAAAAAAAAgCQIAANk7gQAV6EJUITABIbJ3Bsg3GyN1Uxsbm6GwEiD6mSAAAAAAAAAAAAAAAAAAAAAAAAAAAADcAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAf/Z" alt="Facebook"> 
+            </a>
+            <a target="_blank" href="http://www.instgram.com/"> 
+                <img src="data:image/jpeg;base64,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" alt="Instagram"> 
+            </a>
+            <a target="_blank" href="http://www.youtube.com/"> 
+                <img src="https://images.unsplash.com/photo-1649180543887-158357417159?q=80&w=862&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="YouTube"> 
+            </a>
+        </div>
+    </div>
+    <div class="input">
+    
+
+
+
+    <header class="spooky-header">
+        </header>
+
+    <main class="mystery-main">
+        <div class="auth-container">
+            <h2> WELCOME BACK</h2>
+
+            <form action="#" method="POST" class="auth-form">
+                <input type="email" placeholder="البريد الإلكتروني" required>
+                <input type="password" placeholder="كلمة المرور" required>
+                <button type="submit">LOG IN </button>
+                <p>نسيت كلمة المرور؟ | لا تملك حساباً؟ <a href="register.html"> REGISTER NOW</a></p>
+            </form>
+        </div>
+    </main>
+
+    <footer class="spooky-footer">
+    </footer>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</body>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</html>
